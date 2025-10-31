@@ -1,0 +1,77 @@
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Light.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Light.woff') format('woff'),
+        url('CoFoDrifterTrial-Light.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Light.svg#CoFoDrifterTrial-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Hairline.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Hairline.woff') format('woff'),
+        url('CoFoDrifterTrial-Hairline.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Hairline.svg#CoFoDrifterTrial-Hairline') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Black.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Black.woff') format('woff'),
+        url('CoFoDrifterTrial-Black.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Black.svg#CoFoDrifterTrial-Black') format('svg');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Medium.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Medium.woff') format('woff'),
+        url('CoFoDrifterTrial-Medium.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Medium.svg#CoFoDrifterTrial-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Bold.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Bold.woff') format('woff'),
+        url('CoFoDrifterTrial-Bold.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Bold.svg#CoFoDrifterTrial-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Regular.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Regular.woff') format('woff'),
+        url('CoFoDrifterTrial-Regular.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Regular.svg#CoFoDrifterTrial-Regular') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CoFo Drifter Trial';
+    src: url('CoFoDrifterTrial-Thin.woff2') format('woff2'),
+        url('CoFoDrifterTrial-Thin.woff') format('woff'),
+        url('CoFoDrifterTrial-Thin.ttf') format('truetype'),
+        url('CoFoDrifterTrial-Thin.svg#CoFoDrifterTrial-Thin') format('svg');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
